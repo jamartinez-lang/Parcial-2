@@ -5,10 +5,10 @@ Proyecto de ejemplo para gestionar empleados en Java. Incluye una clase `Emplead
 
 ## Información de autoría y versión
 
-- Autor: (autor no especificado)
+- Autor: Jose Angel Martínez
 - Versión: 1.0.0
 
-Si deseas que añada tu nombre y datos de contacto, indícamelos y los incorporo.
+
 
 ## Estructura del repositorio
 
@@ -67,5 +67,3 @@ Los tests de JUnit 5 están en `src/test/java/com/example/EmpleadoTest.java` y c
 - Sustituir `Constantes` por ficheros de propiedades para traducción.
 - Añadir una capa de entrada (parser/CLI) que normalice cargos desde texto y maneje errores de parsing (permite convertir pruebas N5/N6 en casos testables).
 - Integrar un gestor de dependencias y CI (GitHub Actions) para ejecutar tests automáticamente.
-
-Si quieres que implemente alguna de estas mejoras ahora, dime cuál y la hago.
